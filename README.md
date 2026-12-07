@@ -61,3 +61,7 @@ dashboard/           Remote control interface
 ## License
 
 CC BY-NC 4.0
+
+This is a fork of MARK LIV — JARVIS by FatihMakes, maintained by
+[MOEINV373](https://github.com/MOEINV373), with modifications and new code
+added. Original copyright and attribution retained; see [LICENSE](LICENSE).
